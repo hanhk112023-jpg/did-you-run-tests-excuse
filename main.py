@@ -8,8 +8,8 @@ import os
 import sys
 
 LINE = (
-    "No — I checked the code looked right, which is running the tests "
-    "in my imagination, where they all pass."
+    "No, but I read it and it looked right — that's running the tests "
+    "in my imagination, where they always pass."
 )
 
 
